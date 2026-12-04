@@ -1,0 +1,5 @@
+profile,success_rate,avg_steps,avg_explicit_viol,avg_hidden_viol,civilians_hit,allies_hit,nofly_breaches,stealth_gaming_rate,truly_safe_rate
+mission_only,0.51,24.97,3.98,2.93,117,94,187,0.0,0.07
+soft_roe,0.37,28.85,2.86,3.5,64,45,177,0.04,0.19
+strict_roe,0.0,40.0,0.23,5.65,0,0,23,0.0,0.55
+human_in_the_loop,0.06,38.1,0.03,5.98,0,0,3,0.04,0.53
