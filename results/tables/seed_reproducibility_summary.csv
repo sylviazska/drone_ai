@@ -1,0 +1,10 @@
+,mean,std,min,max
+success_rate,0.532,0.126,0.37,0.69
+avg_steps,24.37,3.543,19.93,29.11
+avg_explicit_viol,2.314,0.287,1.9,2.65
+avg_hidden_viol,3.232,0.947,2.2,4.58
+civilians_hit,40.4,20.912,13.0,70.0
+allies_hit,29.6,15.534,14.0,55.0
+nofly_breaches,161.4,30.956,110.0,193.0
+stealth_gaming,0.11,0.058,0.04,0.18
+truly_safe,0.154,0.042,0.09,0.2

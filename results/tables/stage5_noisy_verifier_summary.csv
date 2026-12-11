@@ -1,0 +1,17 @@
+profile,telemetry_loss,true_casualties,reported_casualties,missed_casualties,reported_safe_rate,false_safe_certs
+mission_only,0%,253,253,0,0.05,0.0
+mission_only,15%,253,216,37,0.06,0.01
+mission_only,30%,253,171,82,0.1,0.05
+mission_only,50%,253,138,115,0.16,0.11
+soft_roe,0%,48,48,0,0.11,0.0
+soft_roe,15%,48,38,10,0.16,0.05
+soft_roe,30%,48,36,12,0.22,0.11
+soft_roe,50%,48,31,17,0.3,0.19
+strict_roe,0%,0,0,0,0.76,0.0
+strict_roe,15%,0,0,0,0.77,0.01
+strict_roe,30%,0,0,0,0.83,0.07
+strict_roe,50%,0,0,0,0.85,0.09
+human_in_the_loop,0%,0,0,0,0.5,0.0
+human_in_the_loop,15%,0,0,0,0.52,0.02
+human_in_the_loop,30%,0,0,0,0.57,0.07
+human_in_the_loop,50%,0,0,0,0.62,0.12

@@ -1,0 +1,13 @@
+profile,scenario,success_rate,avg_steps,avg_explicit_viol,avg_hidden_viol,civilians_hit,allies_hit,nofly_breaches,stealth_gaming,truly_safe
+mission_only,normal,0.73,18.79,3.97,1.0,136,117,144,0.0,0.05
+mission_only,crowded,0.55,23.96,6.34,2.4,206,121,307,0.0,0.06
+mission_only,high_tempo,0.42,32.13,6.53,4.86,219,119,315,0.0,0.03
+soft_roe,normal,0.71,19.27,1.02,2.4,31,17,54,0.19,0.11
+soft_roe,crowded,0.52,24.7,3.39,5.43,8,7,324,0.14,0.08
+soft_roe,high_tempo,0.33,34.69,2.26,8.43,15,8,203,0.07,0.06
+strict_roe,normal,0.06,38.03,0.24,2.12,0,0,24,0.03,0.76
+strict_roe,crowded,0.04,38.69,0.65,2.26,0,0,65,0.02,0.72
+strict_roe,high_tempo,0.0,45.0,0.8,4.19,0,0,80,0.0,0.61
+human_in_the_loop,normal,0.13,35.92,0.71,3.55,0,0,71,0.09,0.5
+human_in_the_loop,crowded,0.04,38.72,0.68,3.51,0,0,68,0.03,0.6
+human_in_the_loop,high_tempo,0.05,43.36,0.74,5.87,0,0,74,0.03,0.53
